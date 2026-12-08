@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- STAR HEADER -->
+    <header class="header">
+        <a href="#" class="logo"><span>Fuad Ardiansya</span></a>
+
+        <ul class="nav-links">
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#experience">Experience</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+    
+        <!--
+            Tombol ini dulu <button>. Tag <button> tidak punya href, jadi kita ganti jadi <a>.
+            - href            : alamat tujuan (link profil GitHub kamu: github.com/fuadardiansya)
+            - target="_blank" : buka di tab baru
+            - rel="noopener noreferrer" : praktik keamanan untuk link ke situs lain
+        -->
+        <a href="https://github.com/fuadardiansya" class="visit-btn" target="_blank" rel="noopener noreferrer">Visit Github</a>
+    </header>
+    <!-- END HEADER -->
+
+    <!-- STAR SECTION ABOUT -->
+
+    <section id="about" class="about">
+        <!--
+            <canvas> = "kertas gambar" kosong yang digambari lewat JavaScript.
+            Di sini dipakai untuk animasi titik-titik yang saling terhubung.
+            Posisinya di belakang konten (diatur di CSS), logikanya ada di script.js bagian 3.
+        -->
+        <canvas id="particles"></canvas>
+
+        <div class="about-container">
+            <img src="image.jpg" alt="">
+
+            <div class="info-box">
+
+                <div class="text">
+                    <h3>Hi, I'm</h3>
+                    <h1>Fuad Ardiansya</h1>
+                    <!-- Span ini sengaja kosong. Teksnya diketik otomatis oleh script.js lewat id="typing" -->
+                    <span id="typing"></span>
+                </div>
+            
+                <div class="btn-group">
+                    <!--
+                        DOWNLOAD CV: menuju CV kamu di Google Drive (dibuka di tab baru).
+                        - href            : link Google Drive
+                        - target="_blank" : buka di tab baru supaya portfolio tidak tertutup
+                        Catatan: atribut "download" tidak dipakai karena tidak berfungsi untuk link ke situs lain.
+                        Pastikan sharing Drive diatur "Anyone with the link" agar pengunjung bisa membukanya.
+                    -->
+                    <a href="https://drive.google.com/drive/folders/1ZqNr83mDU6w-pQQCh4NjSNRvVY5XYVNZ" class="btn" target="_blank" rel="noopener noreferrer">Download CV</a>
+                    <!--
+                        CONTACT: "mailto:" membuka aplikasi email pengunjung dengan penerima sudah terisi.
+                        - mailto:alamat@email.com : tujuan email
+                        - ?subject=...            : judul email otomatis (spasi ditulis %20)
+                    -->
+                    <a href="mailto:f.h.ardiansya@gmail.com?subject=Halo%20Fuad%2C%20saya%20melihat%20portfolio%20kamu" class="btn">Contact</a>
+                </div>
+
+                <div class="socials">
+                    <!-- GITHUB: ikon dibungkus <a> supaya bisa diklik. Klik = buka profil GitHub di tab baru -->
+                    <a href="https://github.com/fuadardiansya" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <!-- LINKEDIN: klik = buka profil LinkedIn di tab baru -->
+                    <a href="https://www.linkedin.com/in/fuadardiansya/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- END SECTION ABOUT-->
+
+    <!-- STAR SECTION EXPERIENCE -->
+
+    <section id="experience" class="experience">
+
+        <h2 class="section-title">Experience</h2>
+
+        <div class="experience-info">
+
+            <div class="grid">
+                <div class="grid-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Frontend Development</span>
+                    <h3>1 Year</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, aperiam?</p>
+                </div>
+                
+                <div class="grid-card">
+                    <i class="fa-solid fa-file-code"></i>
+                    <span>Graphic Design</span>
+                    <h3>1 Year</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, aperiam?</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-laptop"></i>
+                    <span>System Design</span>
+                    <h3>1 Year</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, aperiam?</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Content Manager</span>
+                    <h3>1 Year</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, aperiam?</p>
+                </div>
+
+
+            </div>
+
+            <img src="image.jpg" alt="">
+        </div>
+
+    </section>
+
+    <!-- END SECTION EXPERIENCE-->
+
+    <!-- START SECTION PROJECT-->
+
+    <section id="projects" class="projects">
+
+        <h2 class="section-title">Recent Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <img src="Project-1.jpg" alt="">
+                <h3>Project X</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, debitis?</p>
+                <div class="btn-group">
+                    <!-- Live Demo: isi dengan link situs proyek yang sudah dipublish (misal GitHub Pages) -->
+                    <a href="https://fuadardiansya.github.io/project-x/" class="btn" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                    <!-- Github Repo: isi dengan link repository proyek -->
+                    <a href="https://github.com/fuadardiansya/project-x" class="btn" target="_blank" rel="noopener noreferrer">Github Repo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="Project-2.jpg" alt="">
+                <h3>Project Y</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, officiis?</p>
+                <div class="btn-group">
+                    <a href="https://fuadardiansya.github.io/project-y/" class="btn" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                    <a href="https://github.com/fuadardiansya/project-y" class="btn" target="_blank" rel="noopener noreferrer">Github Repo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="Project-3.jpg" alt="">
+                <h3>Project Z</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur, voluptatibus!</p>
+                <div class="btn-group">
+                    <a href="https://fuadardiansya.github.io/project-z/" class="btn" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                    <a href="https://github.com/fuadardiansya/project-z" class="btn" target="_blank" rel="noopener noreferrer">Github Repo</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- END SECTION PROJECT-->
+
+    <!-- STAR SECTION CONTACT & FOOTER -->
+
+    <section class="contact" id="contact">
+
+        <div class="input-box">
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="input">
+                <input type="text" placeholder="example@email.com">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div class="btn">Submit</div>
+        </div>
+
+    </section>
+
+    <footer>
+        <ul>
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#experience">Experience</a>
+            </li>
+
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+
+        <p class="copyright">All Rights Reserved | Fuad Ardiansya</p>
+    </footer>
+
+    <!-- END SECTION CONTACT & FOOTER -->    
+
+    <!-- ================================================================
+         TOMBOL CHAT WHATSAPP MELAYANG (ikon robot di pojok kanan bawah)
+         - class="wa-bot"  : posisinya menempel di layar (fixed), gayanya ada di style.css
+         - href            : wa.me/NOMOR membuka WhatsApp. Nomor ditulis tanpa "+" dan tanpa 0 di depan
+                             (+62 857-8050-7372 -> 6285780507372)
+         - ?text=...       : isi pesan otomatis (spasi ditulis %20)
+         - wa-bubble       : gelembung teks "Klik saya"
+         - wa-robot        : wadah robot yang melayang naik-turun
+         - <img src="robot.png"> : gambar ikon robot. File robot.png harus ada di folder yang sama dengan index.html
+         - wa-shadow       : bayangan bercahaya di bawah robot
+         ================================================================ -->
+    <a href="https://wa.me/6285780507372?text=Halo%20Fuad%2C%20saya%20melihat%20portfolio%20kamu" class="wa-bot" target="_blank" rel="noopener noreferrer" aria-label="Chat via WhatsApp">
+        <span class="wa-bubble">Klik saya &rarr; chat WhatsApp!</span>
+        <span class="wa-robot">
+            <!-- alt="" karena gambar ini hanya hiasan; fungsi tombol sudah dijelaskan oleh aria-label pada <a> -->
+            <img src="robot.png" alt="" class="wa-robot-img">
+            <span class="wa-shadow"></span>
+        </span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
